@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoalGetter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="header">
+      <div class="greeting">
+        <h1 class="greeting__title">Привет, <em id="username">Nursultan</em> 👋</h1>
+        <p class="greeting__date" id="current-date"></p>
+      </div>
+      <div class="avatar">🦁</div>
+    </header>
+
+    <section class="stats-row">
+      <div class="stat-card stat-card--orange">
+        <div class="stat-label">Целей</div>
+        <div class="stat-value" id="stat-goals">—</div>
+        <div class="stat-sub">активные</div>
+      </div>
+      <div class="stat-card stat-card--green">
+        <div class="stat-label">Задач</div>
+        <div class="stat-value" id="stat-tasks">—</div>
+        <div class="stat-sub">выполнено</div>
+      </div>
+      <div class="stat-card stat-card--purple">
+        <div class="stat-label">Серия</div>
+        <div class="stat-value" id="stat-streak">—</div>
+        <div class="stat-sub">дней подряд</div>
+      </div>
+    </section>
+
+    <section class="progress-block">
+      <div class="progress-block__top">
+        <h2 class="progress-block__label">Общий прогресс</h2>
+        <div class="progress-block__pct"><span id="overall-pct">0</span><small>%</small></div>
+      </div>
+      <p class="progress-block__hint" id="progress-hint">Загрузка...</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+
+    <section class="goals-section">
+      <div class="section-header">
+        <h2 class="section-title">Мои цели</h2>
+        <button class="btn-add" id="btn-add-goal">+ Добавить</button>
+      </div>
+      <div class="goals-list" id="goals-list">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
+    </section>
+
+    <section class="streak-row">
+      <div class="streak-fire">🔥</div>
+      <div class="streak-info">
+        <strong id="streak-label">0 дней подряд</strong>
+        <p>Не прерывайте серию сегодня</p>
+      </div>
+      <div class="streak-days" id="streak-days"></div>
+    </section>
+
+    <section class="quote-block">
+      <div class="quote-mark">"</div>
+      <div>
+        <p class="quote-text" id="quote-text"></p>
+        <p class="quote-author" id="quote-author"></p>
+      </div>
+    </section>
+
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
